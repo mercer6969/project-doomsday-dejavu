@@ -1,0 +1,9 @@
+services:
+  backend:
+    build: ./backend
+    container_name: doomsday-backend-dejavu
+    ports:
+      - "8000:8000"
+    environment:
+      - DOOMSDAY_DB_PATH=/app/doomsday.db
+    restart: unless-stopped
