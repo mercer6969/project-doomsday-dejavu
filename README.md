@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./docs/assets/doom-emblem.png" alt="Latverian Doom Crest Emblem" width="96" />
+<img src="./docs/assets/doom-emblem.png" alt="Latverian Doom Crest Emblem" width="100" />
 
 <br/>
 
