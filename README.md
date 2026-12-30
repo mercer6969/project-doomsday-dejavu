@@ -251,7 +251,7 @@ Click **Reset Network** anytime to clear active threats, restore all 12 hosts to
 
 <div align="center">
 
-<img src="./docs/assets/doom-emblem.png" alt="Team DejaVu — Project Doomsday" width="48" />
+<img src="./docs/assets/doom-emblem.png" alt="Team DejaVu — Project Doomsday" width="100" />
 
 **Built by Team DejaVu(Avneesh and Shreya) for DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**
 
