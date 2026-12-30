@@ -7,8 +7,11 @@
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Rajdhani:wght@500;600;700&family=Share+Tech+Mono&display=swap');
     :root {
       --obsidian: #050907;
       --gunmetal: #101916;
@@ -21,15 +24,15 @@
       --crimson: #dc2626;
     }
     * { box-sizing: border-box; }
-    body {
-      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+    html, body {
+      font-family: 'Rajdhani', 'Segoe UI', sans-serif !important; font-size: 15px; letter-spacing: 0.015em;
       background-color: var(--obsidian);
       color: #e2ece7;
       margin: 0;
       overflow-x: hidden;
     }
-    .font-doom { font-family: 'Orbitron', sans-serif; letter-spacing: 0.06em; }
-    .font-mono-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
+    .font-doom { font-family: 'Chakra Petch', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; }
+    .font-mono-code { font-family: 'Share Tech Mono', ui-monospace, monospace; }
 
     /* Latverian metallic armour panels */
     .armour-panel {
@@ -157,7 +160,7 @@
               </span>
             </div>
             <h1 class="font-doom text-lg sm:text-xl font-bold tracking-wider text-white mt-0.5">
-              PROJECT DOOMSDAY <span class="text-emerald-400 font-sans text-xs sm:text-sm font-semibold tracking-normal">· Doom's Network Defence System</span>
+              PROJECT DOOMSDAY <span class="text-emerald-400 text-xs sm:text-sm font-semibold tracking-normal">· Doom's Network Defence System</span>
             </h1>
           </div>
         </div>
@@ -1832,13 +1835,13 @@
             ctx.stroke();
 
             ctx.fillStyle = "#ffffff";
-            ctx.font = `700 ${Math.max(9, Math.round(10 * state.zoom))}px 'JetBrains Mono', monospace`;
+            ctx.font = `700 ${Math.max(9, Math.round(10 * state.zoom))}px 'Share Tech Mono', monospace`;
             ctx.textAlign = "center";
             ctx.textBaseline = "middle";
             ctx.fillText(n.isolated ? "ISO" : String(n.risk), pos.x, pos.y);
 
             ctx.fillStyle = "#e2ece7";
-            ctx.font = `700 ${Math.max(9, Math.round(10.5 * state.zoom))}px 'Inter', sans-serif`;
+            ctx.font = `700 ${Math.max(9, Math.round(10.5 * state.zoom))}px 'Rajdhani', sans-serif`;
             ctx.fillText(n.id, pos.x, pos.y + r + 12);
             ctx.restore();
           }
