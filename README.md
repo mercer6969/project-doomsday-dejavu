@@ -1,50 +1,113 @@
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-# PROJECT DOOMSDAY
-### Doom's Network Defence System — Automated Threat Response & Live Network Visualisation
+<img src="./docs/assets/doom-emblem.png" alt="Latverian Doom Crest Emblem" width="96" />
+
+<br/>
+
+<img src="./docs/assets/banner.svg" alt="PROJECT DOOMSDAY — Doom's Network Defence System" width="100%" />
+
+<br/>
 
 > *"The network is under Doom's protection. Every connection is observed. Every threat is identified. Every breach is contained."*
 
 <br/>
 
-[](https://mercer6969.github.io/project-doomsday-dejavu/)
-[Explore Live API](https://www.google.com/search?q=https%3A%2F%2Fproject-doomsday-dejavu.onrender.com%2Fdocs)
-[Inspect Live Telemetry](https://www.google.com/search?q=https%3A%2F%2Fproject-doomsday-dejavu.onrender.com%2Fapi%2Fstate)
+[![Launch Live Demo](https://img.shields.io/badge/LAUNCH_LIVE_DEMO-Command_Centre-10B981?style=for-the-badge&logo=githubpages&logoColor=white)](https://mercer6969.github.io/project-doomsday-dejavu/)
+[![Explore Live API](https://img.shields.io/badge/LIVE_BACKEND-Swagger_API_Docs-C99A2E?style=for-the-badge&logo=fastapi&logoColor=white)](https://project-doomsday-dejavu.onrender.com/docs)
+[![Inspect Live State](https://img.shields.io/badge/LIVE_TELEMETRY-JSON_State-0B4F35?style=for-the-badge&logo=json&logoColor=white)](https://project-doomsday-dejavu.onrender.com/api/state)
 
 <br/>
 
+![Hackathon](https://img.shields.io/badge/DUNESDAY-Track_1:_The_Multiverse_Protocol-10B981?style=flat-square&labelColor=050907)
+![Team](https://img.shields.io/badge/Team-DejaVu-C99A2E?style=flat-square&labelColor=050907)
+![Frontend](https://img.shields.io/badge/Frontend-GitHub_Pages-181717?style=flat-square&logo=github&logoColor=white)
+![Backend](https://img.shields.io/badge/Backend-FastAPI_on_Render-009688?style=flat-square&logo=fastapi&logoColor=white)
+![ML](https://img.shields.io/badge/Detection-IsolationForest_+_Heuristics-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Audit](https://img.shields.io/badge/Audit_Ledger-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 
+</div>
 
+<br/>
 
-
-
-
-
-&lt;/div&gt;
-
----
+<img src="./docs/assets/divider.svg" width="100%" />
 
 ## What Is Project Doomsday?
 
-**PROJECT DOOMSDAY** is an interactive, full-stack cybersecurity command centre created by **Team DejaVu** for **DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**.
-
-Modern Security Operations Centres (SOCs) often drown operators in opaque, text-heavy alert logs without showing *where* an intrusion is spreading or *why* a detector flagged it. Project Doomsday solves this by combining:
-
-- **Live 12-Node Network Visualisation** — an interactive pan-and-zoom command map showing real-time node health, packet volume, risk heat, and animated attack trajectories.
-- **Transparent Hybrid Threat Detection** — side-by-side **Machine Learning (`IsolationForest`)** and **Deterministic Heuristic Rules** so every alert explicitly states *which* engine triggered it and *why*.
-- **Configurable Automated Containment** — switch seamlessly between **MANUAL**, **ASSISTED**, and **AUTONOMOUS** defence postures with a live risk threshold slider.
-- **DOOM Intelligence Core** — a state-grounded tactical AI advisor that reads live network telemetry to brief operators on active compromises, blast radius, and recommended isolation steps.
+<table>
+  <tr>
+    <td width="34%" align="center" valign="middle">
+      <img src="./docs/assets/doom-doctrine.jpg" alt="Doctor Doom — Latverian Cyber Defence Doctrine" width="100%" />
+      <br/>
+      <sub><strong>Latverian Cyber Defence Doctrine</strong></sub>
+    </td>
+    <td width="66%" valign="top">
+      <p>
+        <strong>PROJECT DOOMSDAY</strong> is a full-stack cybersecurity command centre built by <strong>Team DejaVu</strong> for <strong>DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol</strong>.
+      </p>
+      <p>
+        Traditional Security Operations Centres (SOCs) bury analysts in opaque, text-only alert logs without showing <em>where</em> a threat is moving or <em>why</em> an alert fired. Project Doomsday turns a 12-node enterprise network into an interactive Latverian cyber-command HUD where operators can watch attacks unfold in real time, inspect transparent ML vs. heuristic verdicts, and contain breaches in one click—or let the autonomous engine isolate compromised hosts automatically.
+      </p>
+      <ul>
+        <li><strong>Live 12-Node Network Topology</strong> — Interactive pan-and-zoom map with real-time risk heat, packet telemetry, and animated attack trajectories.</li>
+        <li><strong>Transparent Hybrid Detection</strong> — Side-by-side <code>IsolationForest</code> ML anomaly detection and deterministic heuristic rules.</li>
+        <li><strong>3 Defence Postures</strong> — Live switching across <code>MANUAL</code>, <code>ASSISTED</code>, and <code>AUTONOMOUS</code> modes with a tunable risk threshold slider.</li>
+        <li><strong>DOOM Intelligence Core</strong> — State-grounded tactical AI advisor that reads live telemetry to answer operator questions.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 > [!NOTE]
-> **Safe Simulation Sandbox:** All attacks, packet spikes, rogue devices, and host isolations run inside a self-contained simulation engine with **zero host OS or real network side-effects**.
+> **Zero Host OS Side-Effects:** Every simulated attack, rogue device, packet surge, and host quarantine runs inside an isolated simulation sandbox—safe for live demos on any browser.
 
----
+<img src="./docs/assets/divider.svg" width="100%" />
+
+## Command Centre Visual Tour — The 4 Tactical Views
+
+Every module inside the website is built around a distinct Latverian cyber-command station:
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/doom-header.jpg" alt="Command &amp; Topology View" width="100%" />
+      <h3>1. Command &amp; Topology</h3>
+      <p>
+        Pan and zoom across 12 live network nodes (<code>EXT-NET</code>, <code>GW-01</code>, <code>FW-02</code>, <code>DOOM-CMD-01</code>, <code>WEB-01</code>, <code>CLOUD-EDGE</code>, <code>API-01</code>, <code>AUTH-01</code>, <code>DB-01</code>, <code>WS-01</code>, <code>WS-02</code>, <code>IOT-01</code>, plus dynamic <code>ROGUE-99</code>). Click any node to inspect IP/MAC addresses, packet rates, and risk scores—or quarantine and restore hosts directly.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/doom-attack.jpg" alt="Attack Simulation Console" width="100%" />
+      <h3>2. Live Attack Injection &amp; Containment</h3>
+      <p>
+        Trigger 6 realistic cyber-attack scenarios (Port Scan, Brute-Force, DDoS, Data Exfiltration, Lateral Worm, Rogue Device) and watch crimson attack vectors animate across the graph as the 7-stage defence pipeline reacts in real time.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/doom-intel.jpg" alt="Threat Intelligence &amp; DOOM Core" width="100%" />
+      <h3>3. Threat Intelligence &amp; DOOM AI Core</h3>
+      <p>
+        Inspect every alert's exact detection engine (<strong>ML Anomaly</strong> vs. <strong>Heuristic Rules</strong>), confidence score, and correlation path—then query the <strong>DOOM Intelligence Core</strong> in plain English (e.g., <em>"Which node should I isolate first?"</em>) for state-grounded tactical guidance.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="./docs/assets/doom-analytics.jpg" alt="Analytics &amp; SQLite Audit Trail" width="100%" />
+      <h3>4. Analytics &amp; SQLite Audit Ledger</h3>
+      <p>
+        Track live network risk trajectories, threat-category distributions, and containment metrics through interactive charts, backed by a chronological audit trail persisted on the Render FastAPI backend.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<img src="./docs/assets/divider.svg" width="100%" />
 
 ## How the Project Works (Under the Hood)
 
-Project Doomsday runs as a **decoupled full-stack platform**: the Latverian cyber-command HUD is served statically from **GitHub Pages**, while a containerized **FastAPI + Scikit-Learn + SQLite** engine runs live on **Render**.
+Project Doomsday uses a **decoupled full-stack architecture**: the tactical HUD is hosted on **GitHub Pages**, while a containerized **FastAPI + Scikit-Learn + SQLite** backend runs live on **Render**.
 
-### 1. System Architecture
+### System Architecture
 
 ```mermaid
 flowchart LR
@@ -62,7 +125,7 @@ flowchart LR
         HEUR["Heuristic Rule Engine"]
         RESP["7-Stage Response Engine"]
         AI["State-Grounded DOOM Advisor"]
-        DB["SQLite Audit Database"]
+        DB["SQLite Audit Ledger"]
     end
 
     CLIENT <-->|"HTTPS REST Sync (/api/*)"| API
@@ -79,11 +142,11 @@ flowchart LR
     style SERVER fill:#101916,stroke:#C99A2E,color:#FFFFFF
     style ML fill:#0B4F35,stroke:#10B981,color:#FFFFFF
     style HEUR fill:#0B4F35,stroke:#10B981,color:#FFFFFF
-    style RESP fill:#1F2937,stroke:#C99A2E,color:#FFFFFF
+    style RESP fill:#2A0F12,stroke:#DC2626,color:#FFFFFF
     style DB fill:#050907,stroke:#CBD5E1,color:#FFFFFF
 ```
 
-### 2. What Happens When an Attack Fires (Live Request Lifecycle)
+### Live Request Lifecycle (What Happens When You Click)
 
 ```mermaid
 sequenceDiagram
@@ -94,110 +157,56 @@ sequenceDiagram
     participant DB as SQLite Audit Ledger
 
     User->>UI: Clicks "Inject DDoS" or sends DOOM Chat query
-    UI->>UI: Animates live attack vector & risk spike on topology
+    UI->>UI: Animates live attack trajectory & risk spike on map
     UI->>API: POST /api/simulate/attack (or /api/ai/query)
-    API->>DET: Evaluates packet telemetry (IsolationForest + Rules)
-    DET-->>API: Generates classified alert, confidence score & correlation
-    API->>DB: Writes timestamped detection & containment event
-    API-->>UI: Returns JSON response & keeps API: RENDER LIVE badge green
-    Note over UI,API: If Render is waking from idle, HUD seamlessly uses Local Fallback until live sync reconnects
+    API->>DET: Scores packet telemetry (IsolationForest + Heuristic Rules)
+    DET-->>API: Returns classified alert, confidence score & blast radius
+    API->>DB: Logs timestamped detection & containment record
+    API-->>UI: Returns JSON response & keeps API: RENDER LIVE green
+    Note over UI,API: If Render free tier is waking up, HUD seamlessly uses Local Fallback until live sync reconnects
 ```
 
-### 3. The 7-Stage Automated Response Pipeline
+### The 7-Stage Automated Response Pipeline
 
-Every detected threat is tracked step-by-step through a seven-stage defence lifecycle visible at the top of the Command Centre:
+<img src="./docs/assets/pipeline.svg" alt="7-Stage Automated Defence Pipeline" width="100%" />
 
-```mermaid
-flowchart LR
-    S1["1. DETECT"] --> S2["2. ANALYSE"] --> S3["3. CLASSIFY"] --> S4["4. PRIORITISE"] --> S5["5. RESPOND"] --> S6["6. VERIFY"] --> S7["7. REPORT"]
-
-    style S1 fill:#0D2119,stroke:#10B981,color:#FFFFFF
-    style S2 fill:#0D2119,stroke:#10B981,color:#FFFFFF
-    style S3 fill:#0D2119,stroke:#10B981,color:#FFFFFF
-    style S4 fill:#0D2119,stroke:#C99A2E,color:#FFFFFF
-    style S5 fill:#7F1D1D,stroke:#DC2626,color:#FFFFFF
-    style S6 fill:#0B4F35,stroke:#10B981,color:#FFFFFF
-    style S7 fill:#101916,stroke:#CBD5E1,color:#FFFFFF
-```
-
-| Stage | What the Engine Does |
+| Stage | Engine Responsibility |
 | :--- | :--- |
-| **1. DETECT** | Monitors inbound/outbound packet rates (`in_pps`, `out_pps`) and device join events across all 12 nodes. |
-| **2. ANALYSE** | Scores abnormal traffic bursts with `IsolationForest` and evaluates signature/behaviour rules. |
-| **3. CLASSIFY** | Tags the intrusion type (DDoS, Exfiltration, Lateral Worm, Brute-Force, Port Scan, or Rogue Device) and assigns a confidence score. |
-| **4. PRIORITISE** | Ranks threat severity (`MEDIUM`, `HIGH`, `CRITICAL`) and calculates connected blast radius. |
-| **5. RESPOND** | Executes mode-specific action: alerts operator (`MANUAL`), queues approval (`ASSISTED`), or auto-quarantines (`AUTONOMOUS`). |
-| **6. VERIFY** | Confirms traffic drop and node isolation status on the topology map. |
-| **7. REPORT** | Commits a permanent entry to the SQLite audit ledger and updates analytics charts. |
+| **01 · DETECT** | Tracks inbound/outbound packet rates (`in_pps`, `out_pps`) and rogue join events across all 12 hosts. |
+| **02 · ANALYSE** | Runs `IsolationForest` anomaly scoring alongside deterministic security rules. |
+| **03 · CLASSIFY** | Labels the exact attack class, detection source, and confidence percentage. |
+| **04 · PRIORITISE** | Assigns severity (`MEDIUM`, `HIGH`, `CRITICAL`) and maps downstream blast radius. |
+| **05 · RESPOND** | Acts according to mode: alerts (`MANUAL`), queues approval (`ASSISTED`), or auto-isolates (`AUTONOMOUS`). |
+| **06 · VERIFY** | Confirms traffic suppression and host quarantine state on the topology graph. |
+| **07 · REPORT** | Commits the event to the SQLite audit ledger and updates live analytics charts. |
 
----
+<img src="./docs/assets/divider.svg" width="100%" />
 
 ## How a User Interacts with the Website
 
-Whether you are a judge exploring the live demo or an operator testing automated containment, here is the end-to-end flow inside the Command Centre:
-
-### Step 1 — Enter the Command Centre & Check Live Sync
+### Step 1 — Enter the Command Centre & Verify Live Sync
 1. Open the **[Live Command Centre](https://mercer6969.github.io/project-doomsday-dejavu/)**.
-2. Read the **Latverian Cyber Defence Doctrine** briefing modal and click **Enter Command Centre** (you can reopen this modal anytime by clicking the Doom emblem in the top-left corner).
-3. Check the status pill in the top header:
-   - **`API: RENDER LIVE` (Green)** — Connected live to the FastAPI backend on Render.
-   - **`API: LOCAL FALLBACK` (Amber)** — The free-tier Render server is waking up (~30–60s); all controls remain immediately usable and reconnect automatically once awake.
+2. Review the **Latverian Cyber Defence Doctrine** briefing modal and click **Enter Command Centre** *(reopen anytime via the top-left Doom emblem)*.
+3. Check the live status pill in the top-right header:
+   - **`API: RENDER LIVE` (Green)** — Connected live to the FastAPI backend on Render; every action is logged and persisted.
+   - **`API: LOCAL FALLBACK` (Amber)** — Render's free tier is waking from idle (~30–60s); all controls remain immediately interactive and automatically reconnect.
 
 > [!TIP]
-> **Want a 2-minute guided tour?** Click **Start Guided Demo** in the command bar to launch the built-in **11-step interactive walkthrough**, which guides you through baseline telemetry, threat injection, AI triage, automated containment, and host recovery.
+> **First time exploring?** Click **Start Guided Demo** in the top bar for a built-in **11-step interactive walkthrough** covering baseline monitoring, threat injection, AI triage, automated containment, and recovery.
 
----
+### Step 2 — Compare All 3 Operating Modes & Risk Thresholds
 
-### Step 2 — Explore the 4 Tactical Views
+Switch modes in the command bar and re-run an attack to see the defence engine adapt:
 
-&lt;table&gt;
-  &lt;tr&gt;
-    &lt;th width=&quot;28%&quot;&gt;Workspace View&lt;/th&gt;
-    &lt;th&gt;What You Can Do There&lt;/th&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;strong&gt;1. Command &amp;amp; Topology&lt;/strong&gt;&lt;/td&gt;
-    &lt;td&gt;
-      Pan and zoom across the 12-node network graph (&lt;code&gt;EXT-NET&lt;/code&gt; through &lt;code&gt;DB-01&lt;/code&gt;, &lt;code&gt;AUTH-01&lt;/code&gt;, &lt;code&gt;WS-02&lt;/code&gt;, and dynamic &lt;code&gt;ROGUE-99&lt;/code&gt;). Click any node to inspect its IP, MAC, packet rates, and risk score—then click &lt;strong&gt;Isolate Node&lt;/strong&gt; or &lt;strong&gt;Restore Node&lt;/strong&gt; directly. Use the attack console to inject any of the 6 threat scenarios and watch live red threat vectors animate across the graph.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;strong&gt;2. Threat Intelligence&lt;/strong&gt;&lt;/td&gt;
-    &lt;td&gt;
-      Inspect every active alert with full transparency: see whether it was flagged by &lt;strong&gt;ML Anomaly (IsolationForest)&lt;/strong&gt; or the &lt;strong&gt;Heuristic Rule Engine&lt;/strong&gt;, view the exact packet surge or rule trigger, review confidence percentages, and approve pending containment actions when running in &lt;strong&gt;ASSISTED&lt;/strong&gt; mode.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;strong&gt;3. DOOM Intelligence Core&lt;/strong&gt;&lt;/td&gt;
-    &lt;td&gt;
-      Ask the state-grounded AI advisor natural-language questions (or click quick tactical prompts) such as &lt;em&gt;&quot;Which nodes are compromised?&quot;&lt;/em&gt;, &lt;em&gt;&quot;Explain the latest threat&quot;&lt;/em&gt;, or &lt;em&gt;&quot;What should I isolate first?&quot;&lt;/em&gt;. Responses pull directly from live network state rather than static canned text.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
-    &lt;td&gt;&lt;strong&gt;4. Analytics &amp;amp; Audit&lt;/strong&gt;&lt;/td&gt;
-    &lt;td&gt;
-      Monitor real-time risk-score trajectories, threat-type distributions, and containment metrics via live charts, alongside a chronological audit trail recording every detection, mode change, and quarantine action.
-    &lt;/td&gt;
-  &lt;/tr&gt;
-&lt;/table&gt;
-
----
-
-### Step 3 — Test Defence Modes & Thresholds
-
-Try injecting the same attack (for example, **DDoS on `WEB-01`** or **Lateral Worm on `WS-02`**) across all three operating postures to see how the defence engine adapts:
-
-| Operating Mode | User Experience & Behaviour |
+| Mode | What Happens on Screen |
 | :--- | :--- |
-| **MANUAL** | Threat is detected, visualised, and logged—nothing is isolated until you inspect the node and click **Isolate**. |
-| **ASSISTED** | High-risk threats appear in the **Pending Approvals** queue with a recommended containment action for one-click operator sign-off. |
-| **AUTONOMOUS** | Any node whose risk score crosses your **Risk Threshold Slider (`45`–`95`)** is automatically quarantined in real time, advancing the pipeline straight to **VERIFY** and **REPORT**. |
+| **MANUAL** | Threats are detected, visualised, and logged—nothing is isolated until you inspect the node and click **Isolate Node**. |
+| **ASSISTED** | High-risk threats appear in the **Pending Approvals** queue with a recommended action for one-click operator sign-off. |
+| **AUTONOMOUS** | Any node whose risk crosses your **Risk Threshold Slider (`45`–`95`)** is automatically quarantined in real time and verified. |
 
----
+### Step 3 — Test All 6 Simulated Attack Scenarios
 
-### Step 4 — Trigger All 6 Simulated Attack Scenarios
-
-| Attack Button | Target Path | Detection Engine | Severity |
+| Attack Control | Target Vector | Detection Layer | Severity |
 | :--- | :--- | :--- | :--- |
 | **Port Scan** | `EXT-NET` → `GW-01` | Heuristic Rule Engine | `MEDIUM` |
 | **Brute-Force** | `AUTH-01` → `DB-01` | Heuristic Rule Engine | `HIGH` |
@@ -206,44 +215,46 @@ Try injecting the same attack (for example, **DDoS on `WEB-01`** or **Lateral Wo
 | **Lateral Worm** | `WS-02` → `AUTH-01` | ML Anomaly (`IsolationForest`) | `CRITICAL` |
 | **Rogue Device** | `ROGUE-99` → `WEB-01` | Simulated Threat Event | `CRITICAL` |
 
-Click **Reset Network** at any time to clear alerts, restore all 12 nodes to healthy baseline telemetry, and reset the backend state.
+Click **Reset Network** anytime to clear active threats, restore all 12 hosts to healthy telemetry, and reset the backend state.
 
----
+<img src="./docs/assets/divider.svg" width="100%" />
 
 ## Technical Reference
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Live REST &amp;amp; WebSocket API Endpoints&lt;/strong&gt; (Click to expand)&lt;/summary&gt;
+<details>
+<summary><strong>Live REST &amp; WebSocket API Endpoints</strong> (Click to expand)</summary>
 
-| Method | Endpoint | Description |
+| Method | Endpoint | Purpose |
 | :--- | :--- | :--- |
-| `GET` | `/api/state` | Returns full network snapshot: devices, alerts, operating mode, threshold, and SQLite audit logs |
+| `GET` | `/api/state` | Returns live network snapshot: devices, alerts, mode, threshold, and SQLite audit logs |
 | `POST` | `/api/simulate/attack` | Injects a threat scenario (`portscan`, `ddos`, `bruteforce`, `exfil`, `worm`, `rogue`) |
-| `POST` | `/api/devices/{node_id}/isolate` | Quarantines a compromised node and records the containment event |
-| `POST` | `/api/devices/{node_id}/restore` | Restores an isolated node to normal operation |
+| `POST` | `/api/devices/{node_id}/isolate` | Quarantines a compromised host and logs containment |
+| `POST` | `/api/devices/{node_id}/restore` | Restores an isolated host back to normal operation |
 | `POST` | `/api/mode` | Switches defence posture (`MANUAL`, `ASSISTED`, `AUTONOMOUS`) |
-| `POST` | `/api/threshold` | Sets the autonomous isolation risk threshold (`45`–`95`) |
+| `POST` | `/api/threshold` | Updates autonomous isolation risk threshold (`45`–`95`) |
 | `POST` | `/api/ai/query` | Queries the state-grounded DOOM Intelligence Core |
-| `POST` | `/api/reset` | Resets simulated topology, active alerts, and audit ledger |
-| `WS` | `/ws/telemetry` | Streams live 1-second network telemetry updates |
+| `POST` | `/api/reset` | Resets simulated network topology, alerts, and audit ledger |
+| `WS` | `/ws/telemetry` | Streams live 1-second network telemetry snapshots |
 
-&lt;/details&gt;
+</details>
 
-&lt;details&gt;
-&lt;summary&gt;&lt;strong&gt;Technology Stack&lt;/strong&gt; (Click to expand)&lt;/summary&gt;
+<details>
+<summary><strong>Technology Stack</strong> (Click to expand)</summary>
 
-- **Frontend Command HUD:** HTML5, Tailwind CSS, Interactive Canvas Topology, Chart.js, Chakra Petch / Rajdhani / Share Tech Mono HUD typography (**GitHub Pages**)
+- **Frontend HUD:** HTML5, Tailwind CSS, Interactive Canvas Topology, Chart.js, Chakra Petch / Rajdhani / Share Tech Mono HUD typography (**GitHub Pages**)
 - **Backend Engine:** Python 3.11, FastAPI, Uvicorn, Pydantic v2, WebSockets, Docker (**Render**)
-- **Detection & Persistence:** Scikit-Learn (`IsolationForest`), NumPy, Deterministic Heuristic Rule Engine, SQLite Audit Database
+- **Detection & Persistence:** Scikit-Learn (`IsolationForest`), NumPy, Heuristic Rule Engine, SQLite Audit Database
 
-&lt;/details&gt;
+</details>
 
----
+<br/>
 
-&lt;div align=&quot;center&quot;&gt;
+<div align="center">
 
-Built by **Team DejaVu** for **DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**
+<img src="./docs/assets/doom-emblem.png" alt="Team DejaVu — Project Doomsday" width="48" />
 
-[Launch Live Command Centre](https://mercer6969.github.io/project-doomsday-dejavu/) · [Explore Swagger API Docs](https://www.google.com/search?q=https%3A%2F%2Fproject-doomsday-dejavu.onrender.com%2Fdocs) · [Inspect Live Backend State](https://www.google.com/search?q=https%3A%2F%2Fproject-doomsday-dejavu.onrender.com%2Fapi%2Fstate)
+**Built by Team DejaVu for DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**
 
-&lt;/div&gt;
+[Launch Live Command Centre](https://mercer6969.github.io/project-doomsday-dejavu/) · [Explore Swagger API Docs](https://project-doomsday-dejavu.onrender.com/docs) · [Inspect Live Backend State](https://project-doomsday-dejavu.onrender.com/api/state)
+
+</div>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="7-Stage Automated Response Pipeline">
+  <defs>
+    <linearGradient id="pbg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#050907"/>
+      <stop offset="100%" stop-color="#0B1C15"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="130" rx="12" fill="url(#pbg)" stroke="#10B981" stroke-opacity="0.3" stroke-width="1.5"/>
+  <text x="600" y="26" text-anchor="middle" font-family="'Consolas', monospace" font-size="11" font-weight="700" letter-spacing="3.5" fill="#C99A2E">7-STAGE AUTOMATED DEFENCE PIPELINE</text>
+  <rect x="26" y="42" width="144" height="68" rx="8" fill="#0D2119" stroke="#10B981" stroke-width="1.6"/>
+  <text x="98.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#10B981">STAGE 01</text>
+  <text x="98.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">DETECT</text>
+  <text x="98.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">Telemetry</text>
+  <line x1="174" y1="76" x2="185" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="189,76 183,71 183,81" fill="#C99A2E"/>
+  <rect x="193" y="42" width="144" height="68" rx="8" fill="#0D2119" stroke="#10B981" stroke-width="1.6"/>
+  <text x="265.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#10B981">STAGE 02</text>
+  <text x="265.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">ANALYSE</text>
+  <text x="265.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">ML + Rules</text>
+  <line x1="341" y1="76" x2="352" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="356,76 350,71 350,81" fill="#C99A2E"/>
+  <rect x="360" y="42" width="144" height="68" rx="8" fill="#0D2119" stroke="#10B981" stroke-width="1.6"/>
+  <text x="432.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#10B981">STAGE 03</text>
+  <text x="432.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">CLASSIFY</text>
+  <text x="432.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">Threat Type</text>
+  <line x1="508" y1="76" x2="519" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="523,76 517,71 517,81" fill="#C99A2E"/>
+  <rect x="527" y="42" width="144" height="68" rx="8" fill="#1C1A10" stroke="#C99A2E" stroke-width="1.6"/>
+  <text x="599.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#C99A2E">STAGE 04</text>
+  <text x="599.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">PRIORITISE</text>
+  <text x="599.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">Blast Radius</text>
+  <line x1="675" y1="76" x2="686" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="690,76 684,71 684,81" fill="#C99A2E"/>
+  <rect x="694" y="42" width="144" height="68" rx="8" fill="#2A0F12" stroke="#DC2626" stroke-width="1.6"/>
+  <text x="766.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#DC2626">STAGE 05</text>
+  <text x="766.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">RESPOND</text>
+  <text x="766.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">Containment</text>
+  <line x1="842" y1="76" x2="853" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="857,76 851,71 851,81" fill="#C99A2E"/>
+  <rect x="861" y="42" width="144" height="68" rx="8" fill="#0D2119" stroke="#10B981" stroke-width="1.6"/>
+  <text x="933.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#10B981">STAGE 06</text>
+  <text x="933.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">VERIFY</text>
+  <text x="933.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">Health Check</text>
+  <line x1="1009" y1="76" x2="1020" y2="76" stroke="#C99A2E" stroke-width="2"/>
+  <polygon points="1024,76 1018,71 1018,81" fill="#C99A2E"/>
+  <rect x="1028" y="42" width="144" height="68" rx="8" fill="#111A17" stroke="#CBD5E1" stroke-width="1.6"/>
+  <text x="1100.0" y="60" text-anchor="middle" font-family="'Consolas', monospace" font-size="10" font-weight="700" fill="#CBD5E1">STAGE 07</text>
+  <text x="1100.0" y="81" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="15" font-weight="800" letter-spacing="1.2" fill="#F8FAFC">REPORT</text>
+  <text x="1100.0" y="99" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="11" fill="#94A3B8">SQLite Audit</text>
+</svg>
