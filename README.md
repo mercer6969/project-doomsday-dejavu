@@ -73,4 +73,4 @@ All network telemetry, attack vectors, IP restrictions, and node isolations oper
 
 ---
 
-**Built by Team DejaVu for DUNESDAY · Track 1: Project Doomsday**
+**Built by Team DejaVu(Avneesh and Shreya) for DUNESDAY · Track 1: Project Doomsday**
