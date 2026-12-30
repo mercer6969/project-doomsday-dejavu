@@ -253,7 +253,7 @@ Click **Reset Network** anytime to clear active threats, restore all 12 hosts to
 
 <img src="./docs/assets/doom-emblem.png" alt="Team DejaVu — Project Doomsday" width="48" />
 
-**Built by Team DejaVu for DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**
+**Built by Team DejaVu(Avneesh and Shreya) for DUNESDAY — Track 1: Project Doomsday – The Multiverse Protocol**
 
 [Launch Live Command Centre](https://mercer6969.github.io/project-doomsday-dejavu/) · [Explore Swagger API Docs](https://project-doomsday-dejavu.onrender.com/docs) · [Inspect Live Backend State](https://project-doomsday-dejavu.onrender.com/api/state)
 
