@@ -8,7 +8,7 @@
   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
   <style>
-    @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap');
     :root {
       --obsidian: #050907;
       --gunmetal: #101916;
@@ -22,13 +22,13 @@
     }
     * { box-sizing: border-box; }
     body {
-      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif;
       background-color: var(--obsidian);
       color: #e2ece7;
       margin: 0;
       overflow-x: hidden;
     }
-    .font-doom { font-family: 'Cinzel', Georgia, serif; }
+    .font-doom { font-family: 'Orbitron', sans-serif; letter-spacing: 0.06em; }
     .font-mono-code { font-family: 'JetBrains Mono', ui-monospace, monospace; }
 
     /* Latverian metallic armour panels */
@@ -73,7 +73,7 @@
   <div id="toast-container" class="fixed bottom-4 right-4 z-50 flex flex-col gap-2 max-w-sm pointer-events-none"></div>
 
   <!-- Posture / Doctrine Modal -->
-  <div id="doctrine-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+  <div id="doctrine-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-md p-4">
     <div class="armour-panel-gold rounded-2xl max-w-2xl w-full overflow-hidden">
       <div class="grid grid-cols-1 sm:grid-cols-5">
         <div class="sm:col-span-2 relative min-h-[200px] bg-black">
@@ -82,7 +82,7 @@
         </div>
         <div class="sm:col-span-3 p-5 flex flex-col justify-between">
           <div>
-            <div class="text-[10px] font-bold tracking-[0.22em] uppercase text-[#c99a2e]">Latverian Cyber Defence Doctrine</div>
+            <div class="text-[10px] font-bold tracking-[0.22em] uppercase text-[#c99a2e]">Team DejaVu · Latverian Cyber Defence Doctrine</div>
             <h2 class="font-doom text-xl font-bold text-white mt-1">PROJECT DOOMSDAY</h2>
             <p class="text-xs text-emerald-300/90 italic mt-2 leading-relaxed border-l-2 border-[#c99a2e] pl-3">
               "The network is under Doom's protection. Every connection is observed. Every threat is identified. Every breach is contained."
@@ -104,7 +104,7 @@
           </div>
           <div class="mt-5 flex justify-end">
             <button id="btn-close-doctrine" type="button" class="px-4 py-2 rounded-lg text-xs font-bold uppercase tracking-wider bg-[#c99a2e]/20 hover:bg-[#c99a2e]/35 text-amber-200 border border-[#c99a2e]/50 transition">
-              Return to Command
+              Enter Command Centre
             </button>
           </div>
         </div>
@@ -1967,10 +1967,17 @@
           m.classList.remove("hidden");
           m.classList.add("flex");
         });
-        document.getElementById("btn-close-doctrine").addEventListener("click", () => {
+        function closeDoctrineModal() {
           const m = document.getElementById("doctrine-modal");
           m.classList.add("hidden");
           m.classList.remove("flex");
+        }
+        document.getElementById("btn-close-doctrine").addEventListener("click", closeDoctrineModal);
+        document.getElementById("doctrine-modal").addEventListener("click", (e) => {
+          if (e.target.id === "doctrine-modal") closeDoctrineModal();
+        });
+        window.addEventListener("keydown", (e) => {
+          if (e.key === "Escape") closeDoctrineModal();
         });
 
         document.getElementById("btn-gen-report").addEventListener("click", () => {
