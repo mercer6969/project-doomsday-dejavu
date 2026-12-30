@@ -865,7 +865,6 @@
         }];
 
         setPipelineStage("DETECT");
-        syncBackend("/api/simulate/attack", "POST", { attack_type: type });
         addLog("system", "Defence System Initialised", "12 nodes verified healthy. Telemetry operating in safe simulation mode.", "DOOM-CMD-01");
         syncBackend("/api/reset", "POST");
         updateAllUI();
@@ -1006,6 +1005,7 @@
           document.getElementById("pause-label").textContent = "Pause";
         }
         setPipelineStage("DETECT");
+        syncBackend("/api/simulate/attack", "POST", { attack_type: type });
 
         if (type === "portscan") {
           const n = getNode("EXT-NET");
